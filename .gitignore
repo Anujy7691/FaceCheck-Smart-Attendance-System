@@ -1,0 +1,95 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C Extensions
+*.so
+
+# Distribution / Packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer Logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit Test / Coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Environment Variables
+.env
+.env.*
+
+# SQLite Database
+*.sqlite3
+db.sqlite3
+
+# CSV Exports / Generated Reports
+exports/
+attendance_log.csv
+
+# Face Encodings
+encodings/*.pickle
+encodings/*.pkl
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+*.tmp
+*.log
+
+# Media / Generated Dataset Cache
+dataset/temp/
+dataset/cache/
+
+# Model Files (optional if too large)
+models/*.h5
+models/*.pt
+models/*.pth
+
+# Webcam Testing Output
+test_output/
+
+# Build Files
+*.spec
+
+# Secrets / API Keys
+secret_key.py
+config.py
